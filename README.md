@@ -13,4 +13,6 @@ O app só aceita um pacote com a assinatura certa e com o tamanho e o SHA-256 de
 
 Foto, código do motor, chave ou senha. Este repositório é público.
 
-Ainda não há nenhum pacote publicado.
+## Pacotes
+
+- **Versão 25 (Heat Check 3.2), pacote 1**, de 25/12/2026: figurinhas de ano novo e a letra Agrave.
